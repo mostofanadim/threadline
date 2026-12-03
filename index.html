@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="THREADLINE — contemporary clothing for every identity." />
+    <title>THREADLINE — Wear Your Identity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true"><span>THREADLINE</span></div>
+    <header class="site-header" id="top">
+      <a class="wordmark" href="#top" aria-label="THREADLINE home">THREAD<span>/</span>LINE</a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#collection">Collection</a>
+        <a href="#new-arrivals">New arrivals</a>
+        <a href="#journal">Journal</a>
+      </nav>
+      <div class="header-actions">
+        <button class="text-button" data-open-search type="button">Search</button>
+        <button class="cart-trigger" data-open-cart type="button" aria-label="Open shopping bag">
+          Bag <span class="cart-count">0</span>
+        </button>
+        <button class="menu-trigger" data-menu-toggle type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      </div>
+      <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+        <a href="#collection">Collection</a>
+        <a href="#new-arrivals">New arrivals</a>
+        <a href="#journal">Journal</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-media" data-parallax>
+          <img src="assets/images/hero.jpg" alt="Model wearing contemporary black streetwear" />
+          <div class="hero-shade"></div>
+        </div>
+        <div class="hero-topline"><span>EST. 2024 / DHAKA — NYC</span><span>DROP 01 / 2026</span></div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">The new everyday uniform</p>
+          <h1>WEAR<br /><em>YOUR</em><br />IDENTITY<span>.</span></h1>
+          <a class="magnetic-button hero-cta" href="#new-arrivals">SHOP THE COLLECTION <span>↗</span></a>
+        </div>
+        <div class="hero-footline"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 06</span></div>
+      </section>
+
+      <div class="ticker" aria-label="Threadline motto">
+        <div class="ticker-track"><span>NEW SEASON — NEW STYLE — THREADLINE — WEAR YOUR IDENTITY</span><span>NEW SEASON — NEW STYLE — THREADLINE — WEAR YOUR IDENTITY</span></div>
+      </div>
+
+      <section class="intro section-pad" id="collection">
+        <div class="section-label"><span>01</span><span>THE COLLECTION</span></div>
+        <div class="intro-grid">
+          <div class="intro-heading reveal-up"><p class="eyebrow">Less noise. More you.</p><h2>Clothes for the<br /><span>in-between.</span></h2></div>
+          <div class="intro-copy reveal-up"><p>THREADLINE is a contemporary wardrobe for the people shaping their own frequency. Designed in Dhaka, cut for everywhere.</p><a class="arrow-link" href="#new-arrivals">Explore the edit <span>↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="category-section section-pad">
+        <div class="section-label"><span>02</span><span>SHOP BY CATEGORY</span></div>
+        <div class="category-grid">
+          <a class="category-card category-card--tall reveal-scale" href="#new-arrivals" data-filter-category="women">
+            <img src="assets/images/lookbook-01.jpg" alt="Women’s contemporary layered fashion" /><div class="category-overlay"><span>01</span><h3>Women</h3><span class="arrow-circle">↗</span></div>
+          </a>
+          <a class="category-card reveal-scale" href="#new-arrivals" data-filter-category="men">
+            <img src="assets/images/lookbook-03.webp" alt="Men’s black and cream streetwear" /><div class="category-overlay"><span>02</span><h3>Men</h3><span class="arrow-circle">↗</span></div>
+          </a>
+          <a class="category-card reveal-scale" href="#new-arrivals" data-filter-category="kids">
+            <img src="assets/images/lookbook-04.jpg" alt="Youth streetwear lookbook" /><div class="category-overlay"><span>03</span><h3>Children</h3><span class="arrow-circle">↗</span></div>
+          </a>
+          <a class="category-card category-card--wide reveal-scale" href="#new-arrivals" data-filter-category="accessories">
+            <img src="assets/images/lookbook-02.jpg" alt="Minimal accessories and fashion styling" /><div class="category-overlay"><span>04</span><h3>Accessories</h3><span class="arrow-circle">↗</span></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="product-section section-pad" id="new-arrivals">
+        <div class="section-heading-row reveal-up"><div><div class="section-label"><span>03</span><span>NEW ARRIVALS</span></div><h2>Just in.</h2></div><a class="arrow-link" href="#all-products">View all <span>↗</span></a></div>
+        <div class="filter-row" role="tablist" aria-label="Filter products by category">
+          <button class="filter-button is-active" data-filter="all" type="button">All</button><button class="filter-button" data-filter="women" type="button">Women</button><button class="filter-button" data-filter="men" type="button">Men</button><button class="filter-button" data-filter="kids" type="button">Children</button><button class="filter-button" data-filter="accessories" type="button">Accessories</button>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="feature-banner section-pad">
+        <div class="feature-image reveal-scale"><img src="assets/images/lookbook-02.jpg" alt="Editorial group wearing monochrome fashion" /></div>
+        <div class="feature-copy reveal-up"><p class="eyebrow">The uniform, re-cut</p><h2>Objects with<br /><em>attitude.</em></h2><p>Structured silhouettes. Soft rebellion. A study in the everyday pieces you keep reaching for.</p><a class="magnetic-button magnetic-button--dark" href="#featured-collection">Shop featured <span>↗</span></a></div>
+      </section>
+
+      <section class="product-section section-pad" id="featured-collection">
+        <div class="section-heading-row reveal-up"><div><div class="section-label"><span>04</span><span>FEATURED COLLECTION</span></div><h2>Objects with<br /><em>attitude.</em></h2></div><span class="section-note">A tighter edit of the new uniform.</span></div>
+        <div class="product-grid" id="featured-grid"></div>
+      </section>
+
+      <section class="lookbook section-pad" id="journal">
+        <div class="section-heading-row reveal-up"><div><div class="section-label"><span>05</span><span>THE LOOKBOOK</span></div><h2>Frame by frame.</h2></div><span class="lookbook-hint">Drag / scroll horizontally →</span></div>
+        <div class="lookbook-viewport"><div class="lookbook-track">
+          <article class="lookbook-card lookbook-card--large"><img src="assets/images/lookbook-01.jpg" alt="Editorial womenswear lookbook" /><p>01 — FORM / FUNCTION</p></article>
+          <article class="lookbook-card"><img src="assets/images/lookbook-03.webp" alt="Black streetwear portrait" /><p>02 — CITY / SILENCE</p></article>
+          <article class="lookbook-card lookbook-card--offset"><img src="assets/images/lookbook-04.jpg" alt="Contemporary street style group" /><p>03 — MOVEMENT / REST</p></article>
+          <article class="lookbook-card"><img src="assets/images/lookbook-02.jpg" alt="Monochrome fashion group portrait" /><p>04 — LAYER / LIGHT</p></article>
+        </div></div>
+      </section>
+
+      <section class="product-section product-section--best section-pad" id="all-products">
+        <div class="section-heading-row reveal-up"><div><div class="section-label"><span>06</span><span>BEST SELLERS</span></div><h2>On repeat.</h2></div><span class="section-note">The pieces that stay in rotation.</span></div>
+        <div class="product-grid" id="best-grid"></div>
+      </section>
+
+      <section class="newsletter section-pad">
+        <div class="newsletter-mark">TL<span>/</span></div><div class="newsletter-copy"><p class="eyebrow">Stay in the line</p><h2>First access.<br /><em>No noise.</em></h2><p>New drops, editorial notes, and the occasional good idea. Direct to your inbox.</p></div>
+        <form class="newsletter-form" data-newsletter-form><label for="newsletter-email">Your email address</label><div class="input-row"><input id="newsletter-email" name="email" type="email" placeholder="you@email.com" required /><button type="submit" aria-label="Subscribe to newsletter">↗</button></div><p class="form-message" data-newsletter-message role="status"></p></form>
+      </section>
+    </main>
+
+    <footer class="site-footer section-pad" id="contact">
+      <div class="footer-top"><a class="wordmark wordmark--footer" href="#top">THREAD<span>/</span>LINE</a><p>Contemporary clothing<br />for every identity.<br /><a class="footer-contact" href="mailto:hello@threadline.studio">hello@threadline.studio</a><br />Dhaka / New York</p><a class="footer-facebook" href="https://facebook.com" target="_blank" rel="noreferrer">Facebook ↗</a></div>
+      <div class="footer-bottom"><span>© 2026 THREADLINE STUDIO</span><div><a href="#contact">Contact</a><a href="#top">Back to top ↑</a></div><span>MADE FOR THE IN-BETWEEN</span></div>
+    </footer>
+
+    <aside class="cart-drawer" data-cart-drawer aria-label="Shopping bag" aria-hidden="true"><div class="drawer-head"><h2>Your bag <span class="cart-count">0</span></h2><button class="close-button" data-close-cart type="button" aria-label="Close shopping bag">×</button></div><div class="cart-items" data-cart-items></div><div class="drawer-foot"><div class="subtotal-row"><span>Subtotal</span><strong data-cart-subtotal>$0.00</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="checkout-button" data-open-checkout type="button">Proceed to checkout <span>↗</span></button></div></aside>
+    <div class="overlay" data-overlay></div>
+
+    <div class="modal" data-checkout-modal aria-hidden="true"><div class="modal-inner"><button class="close-button" data-close-checkout type="button" aria-label="Close checkout">×</button><p class="eyebrow">THREADLINE / CHECKOUT</p><h2>Almost yours.</h2><form class="checkout-form" data-checkout-form><div class="field-grid"><label>First name<input name="firstName" required /></label><label>Last name<input name="lastName" required /></label></div><label>Email<input type="email" name="email" required /></label><label>Shipping address<input name="address" required /></label><div class="field-grid"><label>City<input name="city" required /></label><label>Postal code<input name="postal" required /></label></div><button class="checkout-button" type="submit">Place order <span>↗</span></button><p class="form-message" data-checkout-message role="status"></p></form></div></div>
+
+    <div class="search-panel" data-search-panel aria-hidden="true"><button class="close-button" data-close-search type="button" aria-label="Close search">×</button><p class="eyebrow">Search THREADLINE</p><form data-search-form><input name="search" type="search" placeholder="Try “overshirt” or “accessories”" autofocus /><button type="submit">↗</button></form><p class="search-result" data-search-result></p></div>
+  </body>
+</html>
